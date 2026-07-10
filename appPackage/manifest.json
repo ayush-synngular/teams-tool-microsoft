@@ -1,0 +1,49 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/teams/v1.12/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.12",
+  "id": "5985c879-256b-4644-b8d0-3a81fce4a466",
+  "version": "1.0.0",
+  "name": {
+    "short": "Synngular Teams Bot",
+    "full": "Synngular Teams Bot"
+  },
+  "developer": {
+    "name": "Synngular",
+    "websiteUrl": "https://synngular.com",
+    "privacyUrl": "https://synngular.com",
+    "termsOfUseUrl": "https://synngular.com"
+  },
+  "description": {
+    "short": "Synngular Teams Bot for collaboration",
+    "full": "A Microsoft Teams bot for Synngular Platform integration"
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "accentColor": "#004578",
+  "configurableTabs": [],
+  "staticTabs": [],
+  "bots": [
+    {
+      "botId": "5985c879-256b-4644-b8d0-3a81fce4a466",
+      "needsChannelSelector": false,
+      "isNotificationOnly": false,
+      "supportsFiles": false,
+      "scopes": [
+        "team",
+        "personal",
+        "groupchat"
+      ]
+    }
+  ],
+  "composeExtensions": [],
+  "permissions": [
+    "identity",
+    "messageTeamMembers"
+  ],
+  "validDomains": [
+    "example.com",
+    "book-revisit-countless.ngrok-free.dev"
+  ]
+}

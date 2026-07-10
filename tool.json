@@ -1,0 +1,118 @@
+{
+  "name": "${TOOL_NAME:-Microsoft Teams Tool}",
+  "version": "${TOOL_VERSION:-1.0.0}",
+  "runtime": "node",
+  "entryPoint": "src/index.js",
+  "functions": [
+    {
+      "name": "teamsBot.initialize",
+      "description": "Initialize the Microsoft Teams bot",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": []
+      }
+    },
+    {
+      "name": "teamsBot.processInput",
+      "description": "Process user input like a bot would",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string",
+            "description": "The user input to process"
+          }
+        },
+        "required": ["input"]
+      }
+    },
+    {
+      "name": "teamsBot.sendMessage",
+      "description": "Send a message to a channel",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "channelId": {
+            "type": "string",
+            "description": "The channel ID to send the message to"
+          },
+          "message": {
+            "type": "string",
+            "description": "The message to send"
+          }
+        },
+        "required": ["channelId", "message"]
+      }
+    },
+    {
+      "name": "teamsBot.getInfo",
+      "description": "Get bot information",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": []
+      }
+    },
+    {
+      "name": "app.initialize",
+      "description": "Initialize the tab application",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "context": {
+            "type": "object",
+            "description": "The Teams context"
+          }
+        },
+        "required": []
+      }
+    },
+    {
+      "name": "app.render",
+      "description": "Render the application content",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": []
+      }
+    },
+    {
+      "name": "app.handleInteraction",
+      "description": "Handle user interactions in the tab",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "event": {
+            "type": "object",
+            "description": "The user interaction event"
+          }
+        },
+        "required": ["event"]
+      }
+    },
+    {
+      "name": "app.getInfo",
+      "description": "Get application information",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": []
+      }
+    },
+    {
+      "name": "app.updateState",
+      "description": "Update application state",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "newState": {
+            "type": "object",
+            "description": "The new state to apply"
+          }
+        },
+        "required": ["newState"]
+      }
+    }
+  ]
+}
